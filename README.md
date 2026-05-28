@@ -36,7 +36,7 @@
 ##  Connect with me
 -  Email: ashwinkumarga710@gmail.com  
 -  [LinkedIn](https://www.linkedin.com/in/ashwin-kumar-9889a4289/)  
--  
+  
 
 ---
  *Always exploring new ideas in AI, ML, and software development!*  
